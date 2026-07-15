@@ -65,18 +65,6 @@ OptiCrop-Smart-Agriculture/
 
 ---
 
-## ⚙ Installation
-
-git clone https://github.com/aparna-samidala/OptiCrop-Smart-Agriculture.git 
-
-cd OptiCrop-Smart-Agriculture
-
-pip install -r requirements.txt
-
-streamlit run app.py
-
----
-
 ## 💻 How to Use
 
 1. Open the Streamlit application.
@@ -106,12 +94,6 @@ https://opticrop-smart-agriculture-uxhtxrazr9juvnfbxnjrsj.streamlit.app/
 
 ---
 
-## 📁 GitHub Repository
-
-https://github.com/aparna-samidala/OptiCrop-Smart-Agriculture
-
----
-
 ## 🚀 Future Enhancements
 
 - Fertilizer Recommendation
@@ -126,7 +108,7 @@ https://github.com/aparna-samidala/OptiCrop-Smart-Agriculture
 
 ## 👩‍💻 Developer
 
-**Name:**  Samidala Satya Mahalakshmi Aparna
+**Name:**  Shaik Azeez Khadari
 
 
 ## 📌 Conclusion
